@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/health_care/static/css/main.6dfcb6a1.css",
+    "main.js": "/health_care/static/js/main.0c931aa0.js",
+    "index.html": "/health_care/index.html",
+    "main.6dfcb6a1.css.map": "/health_care/static/css/main.6dfcb6a1.css.map",
+    "main.0c931aa0.js.map": "/health_care/static/js/main.0c931aa0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6dfcb6a1.css",
+    "static/js/main.0c931aa0.js"
+  ]
+}
